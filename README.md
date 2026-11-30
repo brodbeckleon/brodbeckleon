@@ -20,6 +20,19 @@ Trained as a polymechanic in CNC machining before moving into software. I still 
 
 ---
 
+## 📸 Off the screen
+
+Biking 🚴 · Volleyball 🏐 · Photography 📷 · Music 🎧
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=dark">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=light">
+  <img alt="Photo of Léon Brodbeck off the screen"
+    src="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=light">
+</picture>
+
 ## 🎯 What I focus on
 
 <table>
@@ -52,19 +65,6 @@ Interoperable health data with HL7 FHIR and openEHR. Implementation Guides, FSH/
   <source media="(max-width: 768px)" srcset="https://skillicons.dev/icons?i=svelte%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cswift%2Cpython%2Cjava%2Cgo%2Cpytorch%2Copencv%2Cdocker%2Clinux%2Cgit%2Cfigma&perline=8">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=svelte%2Cts%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cswift%2Cpython%2Cjava%2Cgo%2Cpytorch%2Copencv%2Cdocker%2Clinux%2Cgit%2Cfigma&perline=16&theme=light">
   <img width="100%" alt="Tech stack: Svelte, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Swift, Python, Java, Go, PyTorch, OpenCV, Docker, Linux, Git, Figma" src="https://skillicons.dev/icons?i=svelte,ts,js,html,css,tailwind,swift,python,java,go,pytorch,opencv,docker,linux,git,figma&perline=16">
-</picture>
-
-## 📸 Off the screen
-
-Biking 🚴 · Volleyball 🏐 · Photography 📷 · Music 🎧
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=dark">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=light">
-  <img alt="Photo of Léon Brodbeck off the screen"
-    src="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=light">
 </picture>
 
 ## 📊 GitHub Stats
