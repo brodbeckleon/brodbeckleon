@@ -18,12 +18,6 @@ Trained as a polymechanic in CNC machining before moving into software. I still 
 
 </div>
 
----
-
-## 📸 Off the screen
-
-Biking 🚴 · Volleyball 🏐 · Photography 📷 · Music 🎧
-
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/widget?theme=dark">
@@ -78,7 +72,10 @@ Interoperable health data with HL7 FHIR and openEHR. Implementation Guides, FSH/
     src="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/stats?theme=light&hide=css,jupyter%20notebook">
 </picture>
 
-<br><br>
+
+## 📸 In my freetime
+
+Biking 🚴 · Volleyball 🏐 · Photography 📷 · Music 🎧
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-widgets-git-main-leon-brodbecks-projects.vercel.app/api/train?theme=dark">
