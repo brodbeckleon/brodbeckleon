@@ -12,9 +12,10 @@ Research assistant at the **ZHAW InIT Visual Computing Lab** in Zurich 🇨🇭,
 
 Trained as a polymechanic in CNC machining before moving into software. I still like building things you can see and touch.
 
-[![Website](https://img.shields.io/badge/Website-brodbeck--leon-0A0A0A?style=flat-square&logo=vercel&logoColor=white)](https://brodbeck-leon-shinichi.vercel.app)
+[![Website](https://img.shields.io/badge/Website-leonbrodbeck.com-0A0A0A?style=flat-square&logo=vercel&logoColor=white)](https://www.leonbrodbeck.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/l%C3%A9on-brodbeck-b71786240/)
 [![Mail](https://img.shields.io/badge/Mail-Say_hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:brodbeckleon@gmail.com)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/brodbeckleon)
 
 </div>
 
